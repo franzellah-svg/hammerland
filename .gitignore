@@ -8,3 +8,6 @@ foto/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# raw videos (edited copies live in site/video)
+video/
