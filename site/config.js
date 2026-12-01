@@ -27,7 +27,6 @@ const SITE = {
   monthsToShow: 6,
   lastBookingDay: 20,   // after this day, the calendar starts from next month
   booked: {
-    "2026-12": 1,
   },
   closed: [],
 
