@@ -151,15 +151,36 @@
     update();
   }
 
+  /* random pick of `n` photos: one per miniature (by title), never the same set
+     shown on the previous visit */
+  function shuffled(list, n) {
+    const key = "hl_last_preview";
+    let last = [];
+    try { last = JSON.parse(localStorage.getItem(key)) || []; } catch (e) {}
+    const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const fresh = mix(list.filter((p) => !last.includes(p.src)));
+    const seen = mix(list.filter((p) => last.includes(p.src)));
+    const out = [], titles = new Set();
+    for (const p of fresh.concat(seen)) {
+      if (out.length >= n) break;
+      if (titles.has(p.title)) continue;
+      titles.add(p.title); out.push(p);
+    }
+    try { localStorage.setItem(key, JSON.stringify(out.map((p) => p.src))); } catch (e) {}
+    return out;
+  }
+
   /* ---------- portfolio + lightbox ---------- */
   const gallery = document.querySelector("[data-gallery]");
   if (gallery) {
     const limit = parseInt(gallery.dataset.gallery, 10) || SITE.portfolio.length;
     const render = (cat) => {
       const featuredOnly = gallery.hasAttribute("data-featured");
-      const items = SITE.portfolio
+      let items = SITE.portfolio
         .filter((p) => !featuredOnly || p.featured)
-        .filter((p) => !cat || cat === "all" || p.category === cat).slice(0, limit);
+        .filter((p) => !cat || cat === "all" || p.category === cat);
+      if (gallery.hasAttribute("data-shuffle")) items = shuffled(items, limit);
+      items = items.slice(0, limit);
       gallery.innerHTML = items.map((p) => `
         <figure tabindex="0" data-src="${p.src}" data-cap="${p.title} — ${p.note}">
           <img src="${p.src}" alt="${p.title}, ${p.note}" loading="lazy">

@@ -53,7 +53,8 @@ const SITE = {
   /* ---------- PORTFOLIO ----------
      Add a photo: put the file in site/img/ and add a line below.
      category: "40k", "aos", "display" or "other" (used by the filters)
-     featured: true  -> also shown on the home page (keep it to 3)
+     The home page shows 3 random photos from this list, different at every visit
+     (featured: true is no longer needed).
   */
   portfolio: [
     { src: "img/oracle-display.jpg", title: "Celestial Oracle", note: "Resin display piece, freehand backdrop", category: "display", featured: true },
