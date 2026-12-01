@@ -7,6 +7,7 @@
   const links = [
     ["index.html", "Home", "home"],
     ["portfolio.html", "Portfolio", "portfolio"],
+    ["videos.html", "Videos", "videos"],
     ["services.html", "Services & Prices", "services"],
     ["slots.html", "Slots", "slots"],
     ["how-it-works.html", "How it works", "process"],
@@ -150,6 +151,10 @@
     calc.closest(".calc").addEventListener("change", update);
     update();
   }
+
+  /* ---------- reels: only one plays at a time ---------- */
+  const reels = document.querySelectorAll(".reels video");
+  reels.forEach((v) => v.addEventListener("play", () => reels.forEach((o) => { if (o !== v) o.pause(); })));
 
   /* random pick of `n` photos: one per miniature (by title), never the same set
      shown on the previous visit */
