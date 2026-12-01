@@ -173,10 +173,11 @@ section + section { border-top: 1px solid var(--line); }
 .bg-video video { height: 118%; width: auto; aspect-ratio: 9 / 16; object-fit: cover; opacity: .6; display: block; flex: none;
   -webkit-mask-image: radial-gradient(ellipse 50% 50% at center, #000 45%, transparent 100%);
   mask-image: radial-gradient(ellipse 50% 50% at center, #000 45%, transparent 100%); }
-.page-head.has-bg-video { padding: 140px 0 120px; }
-/* centred version, behind a call to action */
-.cta.has-bg-video .bg-video { right: auto; left: 50%; transform: translateX(-50%); width: min(100%, 1000px); -webkit-mask-image: none; mask-image: none; }
-.cta.has-bg-video .bg-video video { opacity: .42; height: 125%; }
+/* centred version, behind a whole section */
+.has-bg-video.centered .bg-video { right: auto; left: 50%; transform: translateX(-50%); width: min(100%, 1000px); -webkit-mask-image: none; mask-image: none; }
+.has-bg-video.centered .bg-video video { opacity: .5; height: 115%; }
+/* let the miniature show through the cards */
+.has-bg-video .card { background: rgba(21, 19, 17, .55); -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); }
 @media (max-width: 700px) {
   .bg-video { width: 100%; -webkit-mask-image: none; mask-image: none; }
   .bg-video video { opacity: .28; }
