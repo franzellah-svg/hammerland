@@ -1,5 +1,5 @@
-# original, unedited photos (large, not needed by the site)
-foto/
+﻿# original, unedited photos (large, not needed by the site)
+/foto/
 
 # local Claude settings
 .claude/settings.local.json
@@ -10,4 +10,4 @@ desktop.ini
 .DS_Store
 
 # raw videos (edited copies live in site/video)
-video/
+/video/
