@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commission Slots — Hammerland</title>
+  <meta name="description" content="Monthly commission slots at Hammerland. Limited availability: check which months are open.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="slots">
+  <header id="site-header"></header>
+
+  <main>
+    <div class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Commission slots</span>
+        <h1>The calendar</h1>
+        <p class="lead">I accept a maximum of <span data-max-slots>2</span> commissions per month. One slot is one commission — whether it's a single centrepiece or a small group of characters.</p>
+        <p class="next-slot" data-next-slot></p>
+      </div>
+    </div>
+
+    <section style="padding-top:60px">
+      <div class="wrap">
+        <div class="slots" data-slots></div>
+        <div class="legend">
+          <span><i class="free"></i>Open slot</span>
+          <span><i class="taken"></i>Booked</span>
+        </div>
+        <div class="notice" style="margin-top:50px">
+          <b>How booking works:</b> pick a month in the request form. Your slot is confirmed once we agree on the quote and the deposit is paid — until then, slots go first come, first served.
+        </div>
+        <div class="btn-row"><a class="btn" href="contact.html">Book a slot</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

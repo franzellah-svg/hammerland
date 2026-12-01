@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services &amp; Prices — Hammerland</title>
+  <meta name="description" content="Painting levels, assembly, conversions and basing. Reference prices based on the official retail price of the miniature.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="services">
+  <header id="site-header"></header>
+
+  <main>
+    <div class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Services &amp; prices</span>
+        <h1>Simple, honest pricing</h1>
+        <p class="lead">Reference prices are based on the official Games Workshop retail price of the miniature, multiplied by the painting level. No hidden extras, no surprises.</p>
+      </div>
+    </div>
+
+    <section style="padding-top:60px">
+      <div class="wrap">
+        <div class="grid-3">
+          <div class="card tier">
+            <span class="num">I</span>
+            <h3>Tabletop Ready</h3>
+            <div class="mult" data-mult="tabletop">×2</div>
+            <p class="small">the official retail price</p>
+            <ul>
+              <li>Clean base colours, shading and highlights</li>
+              <li>Looks great on the table at arm's length</li>
+              <li>Textured, finished base</li>
+              <li>Varnished for gaming</li>
+            </ul>
+          </div>
+          <div class="card tier featured">
+            <span class="num">II</span>
+            <h3>Advanced</h3>
+            <div class="mult" data-mult="advanced">×3.5</div>
+            <p class="small">the official retail price</p>
+            <ul>
+              <li>Layered blending and edge highlights</li>
+              <li>Detailed faces, eyes and insignia</li>
+              <li>Effects such as OSL, weathering, glowing weapons</li>
+              <li>Detailed textured base</li>
+            </ul>
+          </div>
+          <div class="card tier">
+            <span class="num">III</span>
+            <h3>Display</h3>
+            <div class="mult" style="font-size:2.2rem">On quote</div>
+            <p class="small">priced individually</p>
+            <ul>
+              <li>Competition-level painting</li>
+              <li>Freehand, smooth transitions, advanced effects</li>
+              <li>Custom display plinth or diorama</li>
+              <li>Made for the shelf, not the dice</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow">Price calculator</span>
+          <h2>Estimate your commission</h2>
+          <p class="lead">Enter the official retail price of the miniature in euro (you'll find it on the Games Workshop webstore). Add extras and your destination to see an indicative total. The final quote is confirmed after I see your request.</p>
+          <p class="muted small">Shipping costs are indicative and depend on the parcel. USD values are an indicative conversion; payments are made in EUR.</p>
+        </div>
+        <div class="calc">
+          <label for="gw-price">Official retail price</label>
+          <div class="input-row"><span>€</span><input id="gw-price" type="text" inputmode="decimal" value="50"></div>
+
+          <label style="margin-top:30px">Extras</label>
+          <div class="choices">
+            <label><input type="checkbox" id="add-base"> Scenic base</label>
+            <label><input type="checkbox" id="add-conv"> Conversion</label>
+            <label><input type="checkbox" id="add-kit"> Buy the kit for me <span class="muted">+ retail price</span></label>
+          </div>
+
+          <label for="ship-zone" style="margin-top:26px">Ship to</label>
+          <select id="ship-zone" class="calc-select"></select>
+
+          <div class="calc-out">
+            <div><span class="lbl">Tabletop Ready</span><span class="eur" id="out-tabletop">—</span><span class="usd" id="usd-tabletop"></span></div>
+            <div><span class="lbl">Advanced</span><span class="eur" id="out-advanced">—</span><span class="usd" id="usd-advanced"></span></div>
+            <div><span class="lbl">Display</span><span class="eur">Quote</span><span class="usd">on request</span></div>
+          </div>
+          <p class="small muted" id="calc-breakdown" style="margin:22px 0 0"></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <span class="eyebrow">Also available</span>
+        <h2>Extras &amp; special cases</h2>
+        <table class="table" style="margin-top:30px">
+          <thead><tr><th>Service</th><th>Details</th><th>Price</th></tr></thead>
+          <tbody>
+            <tr><td>Assembly</td><td class="muted">Clean-up of mould lines, assembly, gap filling.</td><td>Quoted with the commission</td></tr>
+            <tr><td>Conversions</td><td class="muted">Kitbashing, custom poses, sculpted details. Tell me your idea.</td><td>See the calculator<br><span class="muted small">major conversions on quote</span></td></tr>
+            <tr><td>Scenic bases</td><td class="muted">Themed scenic bases with rubble, terrain, vegetation or effects.</td><td>See the calculator</td></tr>
+            <tr><td>Display plinths</td><td class="muted">Wooden plinths, dioramas and display bases.</td><td>On quote</td></tr>
+            <tr><td>Non-GW &amp; resin miniatures</td><td class="muted">Any manufacturer, resin kits and 3D prints. Send photos or a link in the form.</td><td>On quote</td></tr>
+            <tr><td>Sourcing the miniature</td><td class="muted">I can buy the kit for you, or 3D print it in resin. Material cost is covered by the deposit.</td><td>At cost</td></tr>
+            <tr><td>Shipping</td><td class="muted">Tracked and carefully packed. Indicative costs by destination are in the calculator above.</td><td>From €10</td></tr>
+          </tbody>
+        </table>
+        <div class="notice" style="margin-top:40px">
+          <b>What I don't offer:</b> magnetisation and paint stripping of previously painted miniatures.
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap center">
+        <div class="ornament"><span></span></div>
+        <h2>Ready to book?</h2>
+        <p class="lead">Check the next free slot and send me your request.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn" href="contact.html">Request a commission</a>
+          <a class="btn ghost" href="slots.html">See slots</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

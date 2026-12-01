@@ -1,0 +1,10 @@
+# original, unedited photos (large, not needed by the site)
+foto/
+
+# local Claude settings
+.claude/settings.local.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

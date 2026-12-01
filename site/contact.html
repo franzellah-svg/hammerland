@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Commission — Hammerland</title>
+  <meta name="description" content="Request a miniature painting commission from Hammerland.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main>
+    <div class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Commission request</span>
+        <h1>Tell me about your miniature</h1>
+        <p class="lead">Fill in the form and I'll get back to you with a quote and the first available slot. Prefer chatting? DM me on <a href="https://www.instagram.com/kminiaturepainting/" target="_blank" rel="noopener">Instagram</a>.</p>
+        <p class="next-slot" data-next-slot></p>
+      </div>
+    </div>
+
+    <section style="padding-top:60px">
+      <div class="wrap">
+        <form class="form" name="commission" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company" enctype="multipart/form-data">
+          <input type="hidden" name="form-name" value="commission">
+          <p class="hidden"><label>Leave this empty <input name="company"></label></p>
+
+          <div class="field"><label for="f-name">Name</label><input id="f-name" type="text" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
+          <div class="field"><label for="f-ig">Instagram (optional)</label><input id="f-ig" type="text" name="instagram" placeholder="@yourname"></div>
+          <div class="field"><label for="f-country">Country</label><input id="f-country" type="text" name="country" required autocomplete="country-name"></div>
+
+          <div class="field full">
+            <fieldset>
+              <legend>Services</legend>
+              <div class="choices">
+                <label><input type="checkbox" name="services[]" value="Painting" checked> Painting</label>
+                <label><input type="checkbox" name="services[]" value="Assembly"> Assembly</label>
+                <label><input type="checkbox" name="services[]" value="Conversion"> Conversion</label>
+                <label><input type="checkbox" name="services[]" value="Base"> Base</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="field full">
+            <fieldset>
+              <legend>Painting level</legend>
+              <div class="choices">
+                <label><input type="radio" name="level" value="Tabletop Ready" required> Tabletop Ready</label>
+                <label><input type="radio" name="level" value="Advanced"> Advanced</label>
+                <label><input type="radio" name="level" value="Display"> Display</label>
+                <label><input type="radio" name="level" value="Not sure"> Not sure yet</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="field full"><label for="f-minis">Miniature(s)</label><input id="f-minis" type="text" name="miniatures" required placeholder="e.g. Lion El'Jonson, or a resin bust from…"></div>
+          <div class="field full"><label for="f-link">Link to the miniature (optional)</label><input id="f-link" type="url" name="link" placeholder="https://"><p class="hint">GW webstore page, manufacturer page or STL link — especially useful for non-GW and resin pieces.</p></div>
+
+          <div class="field full">
+            <fieldset>
+              <legend>Who provides the miniature?</legend>
+              <div class="choices">
+                <label><input type="radio" name="sourcing" value="I'll ship my miniatures" required checked> I'll ship my miniatures</label>
+                <label><input type="radio" name="sourcing" value="Please buy it for me"> Please buy it for me</label>
+                <label><input type="radio" name="sourcing" value="Please 3D print it in resin"> Please 3D print it in resin</label>
+              </div>
+              <p class="hint hidden" id="buy-note">The deposit will cover the full cost of the kit or print.</p>
+            </fieldset>
+          </div>
+
+          <div class="field full">
+            <fieldset>
+              <legend>Choose your slot</legend>
+              <input type="hidden" name="preferred_month" id="f-month" value="First available">
+              <div class="slots slot-picker" data-slot-picker></div>
+              <p class="hint" id="slot-chosen">Selected: <b>First available</b></p>
+            </fieldset>
+          </div>
+          <div class="field full"><label for="f-photos">Reference photos (optional)</label><input id="f-photos" type="file" name="photos" accept="image/*"><p class="hint">Colour schemes, inspiration, your miniature. Max 8 MB.</p></div>
+
+          <div class="field full"><label for="f-msg">Details</label><textarea id="f-msg" name="message" placeholder="Colour scheme, conversion ideas, base theme, deadline…"></textarea></div>
+
+          <div class="field full">
+            <label class="choices" style="display:block;text-transform:none;letter-spacing:0;font-size:.9rem;color:var(--muted)">
+              <input type="checkbox" name="terms" required style="accent-color:var(--gold)"> I understand that a <span data-deposit>30%</span> deposit books the slot, the balance is due before shipping, and that customs duties outside the EU are my responsibility.
+            </label>
+          </div>
+          <div class="field full"><button class="btn" type="submit">Send request</button></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
